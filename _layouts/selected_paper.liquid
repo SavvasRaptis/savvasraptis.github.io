@@ -83,9 +83,10 @@
     </div>
   {% endif %}
 
+  {% assign altmetric_id = entry.altmetric | default: '' | strip %}
   {% assign selected_has_altmetric_badge = false %}
-  {% if entry.altmetric != 'false' %}
-    {% if entry.altmetric or entry.arxiv or entry.eprint or entry.doi or entry.pmid or entry.isbn %}
+  {% if altmetric_id != 'false' %}
+    {% if altmetric_id != '' or entry.arxiv or entry.doi or entry.pmid or entry.isbn %}
       {% assign selected_has_altmetric_badge = true %}
     {% endif %}
   {% endif %}
@@ -95,14 +96,16 @@
         class="altmetric-embed"
         data-badge-type="2"
         data-badge-popover="right"
-        {% if entry.altmetric != blank and entry.altmetric != 'true' %}
-          data-altmetric-id="{{ entry.altmetric }}"
-        {% elsif entry.arxiv %}
-          data-arxiv-id="{{ entry.arxiv }}"
-        {% elsif entry.eprint %}
-          data-arxiv-id="{{ entry.eprint }}"
+        data-hide-no-mentions="true"
+        {% if entry.altmetric_template %}
+          data-template="{{ entry.altmetric_template | escape }}"
+        {% endif %}
+        {% if altmetric_id != '' and altmetric_id != 'true' %}
+          data-altmetric-id="{{ altmetric_id }}"
         {% elsif entry.doi %}
           data-doi="{{ entry.doi }}"
+        {% elsif entry.arxiv %}
+          data-arxiv-id="{{ entry.arxiv }}"
         {% elsif entry.pmid %}
           data-pmid="{{ entry.pmid }}"
         {% elsif entry.isbn %}
