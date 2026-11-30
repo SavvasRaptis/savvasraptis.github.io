@@ -34,6 +34,7 @@ nav_order: 3
           <div class="talk-grid">
             {% for talk in year.items %}
               {% assign talk_year = talk.date | date: '%Y' %}
+              {% assign talk_display_date = talk.date | date: '%d %b %Y' %}
               {% assign venue_raw = talk.venue | default: '' %}
               {% assign venue_normalized = venue_raw | downcase %}
               {% assign venue_display = venue_raw %}
@@ -147,7 +148,7 @@ nav_order: 3
                 </div>
                 <p class="talk-meta"><em>{{ venue_display }}</em></p>
                 <p class="talk-meta">
-                  {% if talk.location %}{{ talk.location }} | {% endif %}{{ talk.date | date: '%d %b %Y' }}
+                  {% if talk.location %}{{ talk.location }} | {% endif %}{{ talk.date_label | default: talk_display_date }}
                 </p>
                 <div class="talk-links">
                   {% if talk.course %}
