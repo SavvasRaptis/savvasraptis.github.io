@@ -148,15 +148,13 @@ nav_order: 5
   <section class="research-other-strip">
     <div>
       <p class="research-kicker">More work</p>
-      <h3>Additional publications, talks, and research-adjacent projects</h3>
+      <h3>Beyond the research papers</h3>
     </div>
     <p>
-      A broader record of papers, invited talks, conference presentations, and community-facing projects is available
-      through the publication, presentation, and side-project pages.
-      Recent examples include
-      <a href="{{ '/publications/#Toy_Edens_2026shock_detectives' | relative_url }}">Shock Detectives: citizen-science classification of MMS observations</a>
-      and
-      <a href="https://eos.org/science-updates/vast-space-sparse-data-an-ai-answer-to-twin-space-weather-challenges/" target="_blank" rel="noopener noreferrer">Vast Space, Sparse Data: an AI perspective on space-weather challenges</a>.
+      My broader work includes community science through
+      <a href="{{ '/publications/#Toy_Edens_2026shock_detectives' | relative_url }}">Shock Detectives</a>
+      and perspectives on
+      <a href="https://eos.org/science-updates/vast-space-sparse-data-an-ai-answer-to-twin-space-weather-challenges/" target="_blank" rel="noopener noreferrer">artificial intelligence for space weather</a>.
     </p>
     <div class="research-more-links">
       <a class="research-all-publications-link" href="{{ '/publications/' | relative_url }}">Publications</a>

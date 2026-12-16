@@ -76,7 +76,7 @@
     - name: Email
       value:  <a href="mailto:savvas.raptis@jhuapl.edu">savvas.raptis@jhuapl.edu</a> |  <a href="mailto:savvasraptis@pm.me">savvasraptis@pm.me</a>
     - name: Website
-      value: <a href="https://savvasraptis.github.io">savvasraptis.github.io</a>
+      value: <a href="https://savvasraptis.com">savvasraptis.com</a>
     - name: Google Scholar
       value: <a href="https://scholar.google.com/citations?user=PNW-OJEAAAAJ">PNW-OJEAAAAJ</a>
     - name: ORCID

@@ -12,7 +12,8 @@ body {
   h3,
   h4,
   h5,
-  h6 {
+  h6,
+  .publication-row > [id] {
     scroll-margin-top: 66px;
   }
 }
@@ -242,6 +243,11 @@ body.sticky-bottom-footer {
   padding-left: 0;
 }
 
+.selected-paper-card,
+.research-page {
+  --global-text-color-light: color-mix(in srgb, var(--global-text-color) 30%, #{$grey-color});
+}
+
 .selected-paper-card {
   background: var(--global-bg-color);
   border: 1px solid var(--global-divider-color);
@@ -258,6 +264,17 @@ body.sticky-bottom-footer {
   font-size: 0.98rem;
   line-height: 1.33;
   margin: 0;
+
+  a {
+    color: inherit;
+
+    &:hover,
+    &:focus-visible {
+      color: var(--global-theme-color);
+      text-decoration: underline;
+      text-underline-offset: 0.15em;
+    }
+  }
 }
 
 .selected-paper-authors {

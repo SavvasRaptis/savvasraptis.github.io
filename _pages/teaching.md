@@ -29,14 +29,11 @@ nav_order: 6
 - Specialized Topics in Physics: Mechanics, Oscillations, and Waves (High School)
   - Teacher (2013 - 2015)
 
-Extended information with a short syllabus and role descriptions for each course is available in the PDF.
-
 The guest lecture topics include:
 
-- [Applied Machine Learning in Heliophysics](https://savvasraptis.github.io/helio-data-methods/)
+- [Applied Machine Learning in Heliophysics](https://savvasraptis.com/helio-data-methods/)
 - Multi-Spacecraft Techniques and Collisionless Shocks: 2 hours theory + 2 hours hands-on applications, including assignments
 
-A PDF copy of my teaching experience is available here:
 <a href="/files/teaching/Teaching_Experience.pdf" target="_blank" rel="noopener noreferrer" aria-label="Download teaching experience PDF">
   <i class="fa-solid fa-file-arrow-down"></i> Download Teaching Experience (PDF)
 </a>

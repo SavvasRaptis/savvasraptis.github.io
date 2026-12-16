@@ -27,6 +27,6 @@ latest_posts:
   limit: 0
 ---
 
-I am a space plasma physicist and Senior Professional Staff member at the Johns Hopkins University Applied Physics Laboratory. My research in heliophysics examines how collisionless shocks and transient plasma structures transfer energy and accelerate particles, connecting the solar wind with planetary space environments and space weather.
+I am a space plasma physicist and Senior Professional Staff member at the [Johns Hopkins University Applied Physics Laboratory]({{ site.data.socials.work_url }}). My research in heliophysics examines how collisionless shocks and transient plasma structures transfer energy and accelerate particles, connecting the solar wind with planetary space environments and space weather.
 
-My work combines multi-spacecraft observations, statistical modeling, and artificial intelligence (AI), including machine learning (ML), to understand plasma dynamics and develop data-driven models for space-weather applications. I also develop methods for plasma-region classification, event detection, and comparisons between spacecraft observations and simulations.
+My work combines multi-spacecraft observations, including those from NASA’s [MMS](https://mms.gsfc.nasa.gov/) and [IMAP](https://imap.princeton.edu/) missions, with statistical modeling and artificial intelligence (AI), including machine learning (ML). I develop data-driven methods for plasma-region classification, event detection, and space-weather prediction, bridging spacecraft observations and numerical simulations.

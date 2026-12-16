@@ -20,15 +20,6 @@
     query: "",
   };
 
-  function parseYearFromHash(hash) {
-    const cleanHash = hash.replace(/^#/, "");
-    if (!cleanHash) {
-      return "all";
-    }
-    const yearMatch = cleanHash.match(/(?:year-)?(\d{4})/);
-    return yearMatch ? yearMatch[1] : "all";
-  }
-
   function updateHash(year) {
     const nextHash = year === "all" ? "" : `#year-${year}`;
     const nextUrl = `${window.location.pathname}${window.location.search}${nextHash}`;
@@ -275,15 +266,26 @@
     });
   }
 
-  const years = sortedYears(yearCounts(publicationRows));
+  function applyLocationFilter() {
+    const hash = window.location.hash.slice(1);
+    const yearMatch = hash.match(/^(?:year-)?(\d{4})$/);
+    state.year = yearMatch ? yearMatch[1] : "all";
 
-  const hashYear = parseYearFromHash(window.location.hash);
-  if (hashYear !== "all" && years.includes(hashYear)) {
-    state.year = hashYear;
-  } else {
-    updateHash("all");
+    // A paper link can target a row hidden by the previous filters.
+    const target = hash ? document.getElementById(hash) : null;
+    const paper = target?.closest(".publication-row") ? target : null;
+    if (paper) {
+      state.chip = "all";
+      state.query = "";
+      if (searchInput) {
+        searchInput.value = "";
+      }
+    }
+    applyFilters();
+    paper?.scrollIntoView();
   }
 
   setupCitationControls();
-  applyFilters();
+  window.addEventListener("hashchange", applyLocationFilter);
+  applyLocationFilter();
 })();

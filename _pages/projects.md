@@ -2,7 +2,7 @@
 layout: page
 title: side projects
 permalink: /projects/
-description: Research-adjacent tools, packages, and community initiatives.
+description: Scientific tools, educational resources, and community initiatives.
 nav: true
 nav_order: 7
 horizontal: false

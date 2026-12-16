@@ -162,10 +162,15 @@ nav_order: 3
                     {% endif %}
                   {% endif %}
                   {% if show_slides %}
+                    {% assign talk_type = talk.type | downcase %}
+                    {% assign pdf_label = 'Slides/PDF' %}
+                    {% if talk_type contains 'poster' %}
+                      {% assign pdf_label = 'Poster PDF' %}
+                    {% endif %}
                     {% if slides_url contains '://' %}
-                      <a class="talk-link" href="{{ slides_url | replace: ' ', '%20' }}" target="_blank" rel="noopener noreferrer">Slides/PDF</a>
+                      <a class="talk-link" href="{{ slides_url | replace: ' ', '%20' }}" target="_blank" rel="noopener noreferrer">{{ pdf_label }}</a>
                     {% else %}
-                      <a class="talk-link" href="{{ slides_url | replace: ' ', '%20' | relative_url }}" target="_blank" rel="noopener noreferrer">Slides/PDF</a>
+                      <a class="talk-link" href="{{ slides_url | replace: ' ', '%20' | relative_url }}" target="_blank" rel="noopener noreferrer">{{ pdf_label }}</a>
                     {% endif %}
                   {% endif %}
                   {% if show_ppt %}

@@ -29,7 +29,7 @@ layout: default
             {% endif %}
             {% capture sizes %}(min-width: {{ site.max_width }}) 225px, (min-width: 576px) 32vw, 90vw{% endcapture %}
             {%
-              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt=page.profile.image
+              include figure.liquid loading="eager" path=profile_image_path class=profile_image_class sizes=sizes alt="Savvas Raptis"
               cache_bust=true
             %}
           {% endif %}
