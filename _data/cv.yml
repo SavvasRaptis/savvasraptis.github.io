@@ -48,6 +48,14 @@
       description:
         - "Thesis: Solar Energetic Particles: a study of their properties through ESA SREM measurements"
 
+- title: Awards and Honors
+  type: time_table
+  contents:
+    - title: Technical Excellence - Scientific Award
+      institution: Johns Hopkins University Applied Physics Laboratory
+      department: Space Exploration Sector (SES) Honor Awards
+      year: 2026
+
 - title: Leadership and Supervision
   type: list
   contents:
